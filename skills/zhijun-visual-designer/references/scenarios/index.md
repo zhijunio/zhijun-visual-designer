@@ -1,0 +1,61 @@
+# 应用场景索引
+场景定义用途、阅读环境、必要约束和建议规格，不绑定艺术风格、颜色、字体或材质。平台与内容形式可叠加：例如小红书 + 知识卡片 + 任意风格。未指定场景时以实际任务为准，不默认小红书。
+| ID | 场景 | 分类 |
+|---|---|---|
+| `xiaohongshu-cover` | 小红书封面 | [社交媒体与平台发布](social-media.md) |
+| `xiaohongshu-post` | 小红书图文 | [社交媒体与平台发布](social-media.md) |
+| `xiaohongshu-grid` | 小红书九宫格/多图笔记 | [社交媒体与平台发布](social-media.md) |
+| `wechat-cover` | 公众号封面 | [社交媒体与平台发布](social-media.md) |
+| `article-illustration` | 文章配图 | [社交媒体与平台发布](social-media.md) |
+| `short-video-cover` | 短视频封面 | [社交媒体与平台发布](social-media.md) |
+| `social-avatar` | 社交头像 | [社交媒体与平台发布](social-media.md) |
+| `social-banner` | 社交横幅 | [社交媒体与平台发布](social-media.md) |
+| `social-carousel` | 通用轮播图 | [社交媒体与平台发布](social-media.md) |
+| `brand-poster` | 品牌海报 | [商业营销与品牌](marketing-branding.md) |
+| `advertisement` | 商业广告 | [商业营销与品牌](marketing-branding.md) |
+| `product-promo` | 产品宣传图 | [商业营销与品牌](marketing-branding.md) |
+| `product-main-image` | 电商主图 | [商业营销与品牌](marketing-branding.md) |
+| `product-detail` | 电商详情图 | [商业营销与品牌](marketing-branding.md) |
+| `event-poster` | 活动海报 | [商业营销与品牌](marketing-branding.md) |
+| `recruitment` | 招聘海报 | [商业营销与品牌](marketing-branding.md) |
+| `packaging` | 产品包装 | [商业营销与品牌](marketing-branding.md) |
+| `brand-system` | 品牌视觉 | [商业营销与品牌](marketing-branding.md) |
+| `product-launch` | 产品发布 | [商业营销与品牌](marketing-branding.md) |
+| `art-illustration` | 纯艺术插画 | [艺术、娱乐与个人视觉](art-entertainment.md) |
+| `portrait` | 人物肖像 | [艺术、娱乐与个人视觉](art-entertainment.md) |
+| `animal-illustration` | 动物插画 | [艺术、娱乐与个人视觉](art-entertainment.md) |
+| `landscape` | 风景插画 | [艺术、娱乐与个人视觉](art-entertainment.md) |
+| `character-design` | 角色设计 | [艺术、娱乐与个人视觉](art-entertainment.md) |
+| `game-concept` | 游戏概念艺术 | [艺术、娱乐与个人视觉](art-entertainment.md) |
+| `comic-story` | 漫画故事 | [艺术、娱乐与个人视觉](art-entertainment.md) |
+| `mobile-wallpaper` | 手机壁纸 | [艺术、娱乐与个人视觉](art-entertainment.md) |
+| `desktop-wallpaper` | 桌面壁纸 | [艺术、娱乐与个人视觉](art-entertainment.md) |
+| `decorative-art` | 装饰艺术画 | [艺术、娱乐与个人视觉](art-entertainment.md) |
+| `greeting-invitation` | 贺卡与邀请函 | [艺术、娱乐与个人视觉](art-entertainment.md) |
+| `knowledge-card` | 知识卡片 | [教育、知识与信息表达](education-knowledge.md) |
+| `reading-notes` | 读书笔记 | [教育、知识与信息表达](education-knowledge.md) |
+| `article-summary` | 文章总结 | [教育、知识与信息表达](education-knowledge.md) |
+| `thinking-model` | 思维模型 | [教育、知识与信息表达](education-knowledge.md) |
+| `flowchart` | 流程图 | [教育、知识与信息表达](education-knowledge.md) |
+| `data-chart` | 数据图表 | [教育、知识与信息表达](education-knowledge.md) |
+| `cheat-sheet` | 知识速查表 | [教育、知识与信息表达](education-knowledge.md) |
+| `teaching-illustration` | 教学插图 | [教育、知识与信息表达](education-knowledge.md) |
+| `how-to` | 操作指南 | [教育、知识与信息表达](education-knowledge.md) |
+| `public-information` | 公共科普与公益 | [教育、知识与信息表达](education-knowledge.md) |
+| `presentation-cover` | PPT封面 | [办公、技术与数字产品](business-technology.md) |
+| `presentation-visual` | PPT配图 | [办公、技术与数字产品](business-technology.md) |
+| `business-report` | 商业报告 | [办公、技术与数字产品](business-technology.md) |
+| `architecture-diagram` | 技术架构图 | [办公、技术与数字产品](business-technology.md) |
+| `website-banner` | 网站Banner | [办公、技术与数字产品](business-technology.md) |
+| `ui-visual` | UI视觉稿 | [办公、技术与数字产品](business-technology.md) |
+| `app-splash` | App启动页 | [办公、技术与数字产品](business-technology.md) |
+| `dashboard` | 数据仪表盘 | [办公、技术与数字产品](business-technology.md) |
+| `software-intro` | 软件产品介绍 | [办公、技术与数字产品](business-technology.md) |
+| `book-cover` | 书籍封面 | [出版与印刷](publishing-print.md) |
+| `magazine-cover` | 杂志封面 | [出版与印刷](publishing-print.md) |
+| `book-illustration` | 书籍插画 | [出版与印刷](publishing-print.md) |
+| `brochure` | 宣传册 | [出版与印刷](publishing-print.md) |
+| `print-poster` | 印刷海报 | [出版与印刷](publishing-print.md) |
+| `merch-design` | 文创与服装图案 | [出版与印刷](publishing-print.md) |
+
+自定义用途直接根据目标建立临时场景；只有用户要求保存时才更新库。
