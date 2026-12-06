@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/readme/hero-v2.svg" width="100%" alt="zhijun-visual-designer: build the look and combine style, scene, palette, and character into visual deliverables">
+  <img src="assets/readme/hero.svg" width="100%" alt="zhijun-visual-designer: build the look and combine style, scene, palette, and character into visual deliverables">
 </p>
 
 # zhijun-visual-designer
@@ -49,12 +49,6 @@ npx skills add . --skill zhijun-visual-designer
 - 仅重新生成第 3 页并修改标题，保留其余页面和旧版本。
 
 用户无需填写固定参数表。简单需求直接处理；关键歧义才询问，复杂系列可分轮确定要求。明确要求只输出提示词时，不生成图片。
-
-### 怪诞手绘插画风示例
-
-以“整理书桌，开始写作”为主题：角色采用黑白线稿；红色指出问题，橙色引导从杂乱纸堆到书写区域的主路径，蓝色标注当前阶段。角色参考图只用于识别 zhijunio，不决定成品画风或构图。
-
-![怪诞手绘插画风：整理书桌，开始写作](docs/assets/grotesque-handdrawn-desk.png)
 
 ## 能力与组织
 
