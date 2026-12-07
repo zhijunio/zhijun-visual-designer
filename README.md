@@ -72,21 +72,13 @@ npx skills add . --skill zhijun-visuals
 ### 文章正文配图
 
 ~~~~text
-使用 Zhijun Visuals 为下面这篇文章生成一张 16:9 正文配图。选择编辑式手绘风格，不要出现文字或人物。先从文章中提炼一个具体物件或动作来表达核心观点，再生成图片。
-
-文章：
-[粘贴文章]
+使用 Zhijun Visuals 为下面这篇文章生成一张 16:9 正文配图。选择编辑式手绘风格，不要出现文字或人物。先从文章中提炼一个具体物件或动作来表达核心观点，再生成图片。文章：[粘贴文章]
 ~~~~
 
 ### 知识卡
 
 ~~~~text
-使用 Zhijun Visuals 制作一张 3:4 中文知识卡，采用批注式阅读页风格。只使用我提供的内容，不补充未经核实的事实；区分原文、摘要和批注，并逐字保留引号中的文字。标注来源。
-
-内容：
-[粘贴资料]
-来源：
-[作者、书名或链接]
+使用 Zhijun Visuals 制作一张 3:4 中文知识卡，采用批注式阅读页风格。只使用我提供的内容，不补充未经核实的事实；区分原文、摘要和批注，并逐字保留引号中的文字。标注来源。内容：[粘贴资料]；来源：[作者、书名或链接]
 ~~~~
 
 ### 编辑照片
@@ -98,18 +90,19 @@ npx skills add . --skill zhijun-visuals
 ### 连续系列图
 
 ~~~~text
-使用 Zhijun Visuals 将下面的教程制作成 4 张连续的 3:4 图片，采用编辑式信息图风格。先按步骤拆分内容，再逐张生成；画内编号统一为 01/04 至 04/04，每张都能独立理解并标注来源，不要添加教程中没有的信息。
-
-教程内容：
-[粘贴教程]
-来源：
-[来源链接]
+使用 Zhijun Visuals 将下面的教程制作成 4 张连续的 3:4 图片，采用编辑式信息图风格。先按步骤拆分内容，再逐张生成；画内编号统一为 01/04 至 04/04，每张都能独立理解并标注来源，不要添加教程中没有的信息。教程内容：[粘贴教程]；来源：[来源链接]
 ~~~~
 
 ### 苹果产品风
 
 ~~~~text
 使用 Zhijun Visuals 采用苹果产品风，为一款无品牌蓝牙音箱生成一张 16:9 横版产品主视觉。选择浅色主视觉模式：纯白背景、柔和定向棚拍光，音箱居中偏下并保留充足留白；重点呈现织物网面和金属边缘。不要文字、Logo、额外道具、光晕或粒子。
+~~~~
+
+### 极简几何扁平插画
+
+~~~~text
+使用 Zhijun Visuals 采用极简几何扁平插画，画一盆置于纯暖米色背景中央的仙人掌。用简洁圆润的深浅绿色几何色块表现掌片，配陶土色花盆和一处柔和投影；保持留白，不加文字、纹理或多余装饰。
 ~~~~
 
 ## 风格一览
@@ -139,6 +132,7 @@ npx skills add . --skill zhijun-visuals
 | 叙事插画 | [黑白史诗幻想](skills/zhijun-visuals/references/styles/black-white-epic-fantasy.md) | 宏大叙事和突破主题海报 |
 | 叙事插画 | [极简人文编辑](skills/zhijun-visuals/references/styles/minimal-humanist-editorial.md) | 观点文章、概念图和简洁报告 |
 | 叙事插画 | [黏土 3D 编辑插画](skills/zhijun-visuals/references/styles/clay-3d-editorial.md) | 单一黏土主体或物件隐喻 |
+| 扁平插画 | [极简几何扁平插画](skills/zhijun-visuals/references/styles/minimal-geometric-flat-illustration.md) | 人物、动物、植物和日常物件的简化单主体插画 |
 | 概念与科技 | [像素关卡隐喻](skills/zhijun-visuals/references/styles/pixel-level-metaphor.md) | 用单个像素游戏场景表达机制 |
 | 概念与科技 | [复古油墨点阵隐喻](skills/zhijun-visuals/references/styles/retro-ink-dot-matrix-metaphor.md) | 科技、研究和抽象观点封面 |
 | 概念与科技 | [极简视觉隐喻](skills/zhijun-visuals/references/styles/minimal-metaphor.md) | 用单一视觉隐喻突出抽象观点 |

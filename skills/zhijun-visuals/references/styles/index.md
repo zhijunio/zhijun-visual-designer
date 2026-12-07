@@ -62,6 +62,12 @@
 | 极简视觉隐喻 | [minimal-metaphor.md](minimal-metaphor.md) |
 | 暗黑霓虹科技 | [dark-neon-tech.md](dark-neon-tech.md) |
 
+## 扁平插画
+
+| 风格 | 参考文件 |
+|---|---|
+| 极简几何扁平插画 | [minimal-geometric-flat-illustration.md](minimal-geometric-flat-illustration.md) |
+
 ## 海报与字体设计
 
 | 风格 | 参考文件 |
