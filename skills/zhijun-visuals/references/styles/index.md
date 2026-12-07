@@ -76,6 +76,7 @@
 
 | 风格 | 参考文件 |
 |---|---|
+| 苹果产品风 | [apple-product-style.md](apple-product-style.md) |
 | 极简公共空间摄影 | [minimal-public-space-photography.md](minimal-public-space-photography.md) |
 | 东方禅意极简建筑海报 | [oriental-zen-architectural-poster.md](oriental-zen-architectural-poster.md) |
 | Kimi 档案桌 | [kimi-archive-desk.md](kimi-archive-desk.md) |

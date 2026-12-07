@@ -106,6 +106,12 @@ npx skills add . --skill zhijun-visuals
 [来源链接]
 ~~~~
 
+### 苹果产品风
+
+~~~~text
+使用 Zhijun Visuals 采用苹果产品风，为一款无品牌蓝牙音箱生成一张 16:9 横版产品主视觉。选择浅色主视觉模式：纯白背景、柔和定向棚拍光，音箱居中偏下并保留充足留白；重点呈现织物网面和金属边缘。不要文字、Logo、额外道具、光晕或粒子。
+~~~~
+
 ## 风格一览
 
 完整规则和示例见[风格索引](skills/zhijun-visuals/references/styles/index.md)。下表概括各风格常见用途；选择后仍以对应风格文件的范围和边界为准。
@@ -143,6 +149,7 @@ npx skills add . --skill zhijun-visuals
 | 海报与字体 | [像素选区杂志封面](skills/zhijun-visuals/references/styles/pixel-select-editorial-cover.md) | 数字文化和聚焦主题封面 |
 | 海报与字体 | [极简运动速度海报](skills/zhijun-visuals/references/styles/minimal-sports-speedline-poster.md) | 运动、竞赛和器材主题 |
 | 摄影与场景 | [极简公共空间摄影](skills/zhijun-visuals/references/styles/minimal-public-space-photography.md) | 空间秩序、等待和疏离主题 |
+| 摄影与场景 | [苹果产品风](skills/zhijun-visuals/references/styles/apple-product-style.md) | 产品主视觉、材质特写、配色陈列、结构拆解和生活场景 |
 | 摄影与场景 | [东方禅意极简建筑海报](skills/zhijun-visuals/references/styles/oriental-zen-architectural-poster.md) | 静观、留白和东方哲思 |
 | 摄影与场景 | [Kimi 档案桌](skills/zhijun-visuals/references/styles/kimi-archive-desk.md) | 研究、产品或创意项目的桌面静物 |
 | 摄影与场景 | [暖阳书页摄影](skills/zhijun-visuals/references/styles/warm-sunlit-book-page-photography.md) | 阅读札记和书摘卡 |
@@ -179,6 +186,8 @@ npx skills add . --skill zhijun-visuals
 |---|---|---|---|
 | <a href="assets/examples/clay-3d-editorial/01-next-step-clay-3d-first-block.png"><img src="assets/examples/clay-3d-editorial/01-next-step-clay-3d-first-block.png" width="140" alt="黏土 3D 编辑插画"></a><br>黏土 3D 编辑插画 | <a href="assets/examples/comic-ink/01-agent-task-assignment-and-review.png"><img src="assets/examples/comic-ink/01-agent-task-assignment-and-review.png" width="140" alt="漫画墨线"></a><br>漫画墨线 | <a href="assets/examples/editorial-handdrawn/01-next-step-character-step.png"><img src="assets/examples/editorial-handdrawn/01-next-step-character-step.png" width="140" alt="编辑式手绘"></a><br>编辑式手绘 | <a href="assets/examples/minimal-metaphor/01-next-step-minimal-metaphor.png"><img src="assets/examples/minimal-metaphor/01-next-step-minimal-metaphor.png" width="140" alt="极简视觉隐喻"></a><br>极简视觉隐喻 |
 | <a href="assets/examples/minimal-public-space-photography/01-waiting-public-space.png"><img src="assets/examples/minimal-public-space-photography/01-waiting-public-space.png" width="140" alt="极简公共空间摄影"></a><br>极简公共空间摄影 | <a href="assets/examples/retro-ink-dot-matrix-metaphor/01-focus-dot-matrix.png"><img src="assets/examples/retro-ink-dot-matrix-metaphor/01-focus-dot-matrix.png" width="140" alt="复古油墨点阵隐喻"></a><br>复古油墨点阵隐喻 | <a href="assets/examples/tech-vector/01-mise-tech-vector.png"><img src="assets/examples/tech-vector/01-mise-tech-vector.png" width="140" alt="科技矢量信息图"></a><br>科技矢量信息图 |  |
+| <a href="assets/examples/apple-product-style/01-wireless-speaker-product-hero.png"><img src="assets/examples/apple-product-style/01-wireless-speaker-product-hero.png" width="140" alt="苹果产品风：浅色主视觉"></a><br>苹果产品风：浅色主视觉 | <a href="assets/examples/apple-product-style/02-dark-pro.png"><img src="assets/examples/apple-product-style/02-dark-pro.png" width="140" alt="苹果产品风：深色 Pro"></a><br>深色 Pro | <a href="assets/examples/apple-product-style/03-material-detail.png"><img src="assets/examples/apple-product-style/03-material-detail.png" width="140" alt="苹果产品风：材质特写"></a><br>材质特写 | <a href="assets/examples/apple-product-style/04-color-lineup.png"><img src="assets/examples/apple-product-style/04-color-lineup.png" width="140" alt="苹果产品风：多配色陈列"></a><br>多配色陈列 |
+| <a href="assets/examples/apple-product-style/05-exploded-view.png"><img src="assets/examples/apple-product-style/05-exploded-view.png" width="140" alt="苹果产品风：概念结构拆解"></a><br>概念结构拆解 | <a href="assets/examples/apple-product-style/06-lifestyle-scene.png"><img src="assets/examples/apple-product-style/06-lifestyle-scene.png" width="140" alt="苹果产品风：自然生活场景"></a><br>自然生活场景 |  |  |
 
 ## 项目内容
 
