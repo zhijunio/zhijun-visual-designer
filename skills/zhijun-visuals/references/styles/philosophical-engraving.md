@@ -40,7 +40,3 @@ description: 适用于认知、思想和社会议题的概念海报，以高反�
 ## 生图提示词骨架
 
 用高反差黑白哲学版画表现【主题】，以一个明确的象征场景为主焦点，用精细雕刻排线、深黑阴影与纯白留光塑造空间和情绪；标题及短说明保持醒目可读，不添加无关机械细节或彩色装饰。
-
-## 风格示例
-
-![philosophical-engraving 风格示例](../../../../assets/examples/philosophical-engraving/01-judgment-light.png)

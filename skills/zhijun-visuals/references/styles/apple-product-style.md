@@ -50,13 +50,3 @@ description: 适用于单品宣传与产品系列展示，以克制背景、柔�
 ## 生图提示词骨架
 
 采用苹果产品风的【画面模式】为【产品】制作【用途】图片。以【纯白／浅灰／纯黑／简洁生活环境】为背景，用【柔和定向棚拍光／窄幅轮廓光／自然窗光】呈现【产品材质与细节】。让产品作为唯一主角，按【位置、大小、视角、留白】组织画面；【多配色陈列说明／组件拆解顺序／生活环境说明，仅适用时填写】。需要出现的文字为【准确文字；无文字时省略】。保持克制、干净、真实的商业产品摄影质感；避免 Logo、额外物件、粒子、光晕、霓虹发光、粗重阴影和繁杂背景。产品细节以用户提供的素材和资料为准。
-
-风格示例：
-
-| 浅色主视觉 | 深色 Pro | 材质特写 |
-|---|---|---|
-| <a href="../../../../assets/examples/apple-product-style/01-wireless-speaker-product-hero.png"><img src="../../../../assets/examples/apple-product-style/01-wireless-speaker-product-hero.png" width="180" alt="苹果产品风：无线音箱浅色主视觉"></a> | <a href="../../../../assets/examples/apple-product-style/02-dark-pro.png"><img src="../../../../assets/examples/apple-product-style/02-dark-pro.png" width="180" alt="苹果产品风：无线音箱深色 Pro 主视觉"></a> | <a href="../../../../assets/examples/apple-product-style/03-material-detail.png"><img src="../../../../assets/examples/apple-product-style/03-material-detail.png" width="180" alt="苹果产品风：无线音箱材质特写"></a> |
-| 多配色陈列 | 结构拆解 | 自然生活场景 |
-| <a href="../../../../assets/examples/apple-product-style/04-color-lineup.png"><img src="../../../../assets/examples/apple-product-style/04-color-lineup.png" width="180" alt="苹果产品风：无线音箱多配色陈列"></a> | <a href="../../../../assets/examples/apple-product-style/05-exploded-view.png"><img src="../../../../assets/examples/apple-product-style/05-exploded-view.png" width="180" alt="苹果产品风：无线音箱概念结构拆解"></a> | <a href="../../../../assets/examples/apple-product-style/06-lifestyle-scene.png"><img src="../../../../assets/examples/apple-product-style/06-lifestyle-scene.png" width="180" alt="苹果产品风：无线音箱自然生活场景"></a> |
-| 竖版浅色海报 | 竖版深色 Pro 海报 |  |
-| <a href="../../../../assets/examples/apple-product-style/07-quiet-listening-poster.png"><img src="../../../../assets/examples/apple-product-style/07-quiet-listening-poster.png" width="120" alt="苹果产品风：无线音箱浅色竖版海报"></a> | <a href="../../../../assets/examples/apple-product-style/08-dark-pro-vertical-poster.png"><img src="../../../../assets/examples/apple-product-style/08-dark-pro-vertical-poster.png" width="120" alt="苹果产品风：无线音箱深色 Pro 竖版海报"></a> |  |

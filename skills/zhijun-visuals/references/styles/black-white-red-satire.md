@@ -40,7 +40,3 @@ description: 适用于观点对照和轻讽刺海报，以粗黑线、夸张分�
 ## 生图提示词骨架
 
 用黑白红讽刺漫画表现【主题】，以粗黑手绘线、简化造型和夸张但清楚的视觉反差呈现【冲突或笑点】；用红色集中强调关键动作或结论，按内容安排单幅或少量分镜，避免文字拥挤和无关装饰。
-
-## 风格示例
-
-![black-white-red-satire 风格示例](../../../../assets/examples/black-white-red-satire/01-planning-blocks-start.png)

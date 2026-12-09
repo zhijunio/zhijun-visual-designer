@@ -42,7 +42,3 @@ description: 适用于抽象观点配图、封面和海报，以单一视觉隐�
 ## 生图提示词骨架
 
 将【主题】压缩成一个清晰的视觉隐喻与单一焦点，以克制的形状、光影和大量留白表达观点；不添加无助于理解的装饰或次要信息。
-
-## 风格示例
-
-![minimal-metaphor 风格示例](../../../../assets/examples/minimal-metaphor/01-next-step-minimal-metaphor.png)

@@ -38,7 +38,3 @@ description: 适用于科技、研究和抽象观点，以机械铅字和小型�
 ## 生图提示词骨架
 
 以纯色暖灰米背景和深色复古机械铅字呈现准确标题【标题】，配一个小型黑色油墨点阵隐喻【隐喻】；让网点表达轮廓与方向，保留留白，不加入其他颜色或说明文字。
-
-## 风格示例
-
-![retro-ink-dot-matrix-metaphor 风格示例](../../../../assets/examples/retro-ink-dot-matrix-metaphor/01-focus-dot-matrix.png)

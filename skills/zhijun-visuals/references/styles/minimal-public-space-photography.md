@@ -38,7 +38,3 @@ description: 适用于空间秩序、等待与疏离主题，以克制的建筑�
 ## 生图提示词骨架
 
 以真实建筑摄影呈现【公共空间】，用清楚透视、低饱和色彩和大面积留白表达【主题】；将准确标题【标题】融入空间边界，避免拥挤元素和夸张广告感。
-
-## 风格示例
-
-![minimal-public-space-photography 风格示例](../../../../assets/examples/minimal-public-space-photography/01-waiting-public-space.png)

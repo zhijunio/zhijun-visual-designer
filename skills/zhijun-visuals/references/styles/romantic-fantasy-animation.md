@@ -40,7 +40,3 @@ description: 适用于故事感插画、观点海报和轻量知识图，以动�
 ## 生图提示词骨架
 
 以动画电影式手绘场景表现【主题】，用水粉质感、层叠的前中远景、柔和自然光和空气透视营造诗意故事感；根据主题重构环境与主体，文字简短清晰，不堆叠无关奇幻装饰。
-
-## 风格示例
-
-![romantic-fantasy-animation 风格示例](../../../../assets/examples/romantic-fantasy-animation/01-slow-toward-horizon.png)

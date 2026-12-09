@@ -42,7 +42,3 @@ description: 适用于封面、海报和少字知识卡，以单一黏土主体�
 ## 生图提示词骨架
 
 用哑光、可触摸的黏土造型表现【主题】，通过少量物件关系讲清核心意思；采用简洁场景、柔和高光与自然接触阴影，保持焦点明确。
-
-## 风格示例
-
-![clay-3d-editorial 风格示例](../../../../assets/examples/clay-3d-editorial/01-next-step-clay-3d-first-block.png)
