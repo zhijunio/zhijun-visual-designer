@@ -1,30 +1,36 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="112" viewBox="0 0 1000 112" role="img" aria-labelledby="title desc">
-  <title id="title">海军蓝个人配色预设</title>
-  <desc id="desc">象牙白背景、深海军蓝主色、冷浅蓝辅助色和柔亮橙强调色。</desc>
+  <title id="title">个人配色预设：五色核心色板</title>
+  <desc id="desc">高亮蓝主色、象牙白背景、石墨灰前景色、冷浅蓝辅助色和柔和橙强调色。</desc>
   <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
     <g transform="translate(0 0)">
-      <rect width="242" height="112" rx="12" fill="#F8F8F6" stroke="#D9DEE6"/>
-      <text x="18" y="38" fill="#243B6B" font-size="17" font-weight="700">背景</text>
-      <text x="18" y="68" fill="#596579" font-size="15">象牙白</text>
-      <text x="18" y="94" fill="#596579" font-size="14">#F8F8F6</text>
+      <rect width="190" height="112" rx="12" fill="#4E8DFF"/>
+      <text x="14" y="34" fill="#FFFFFF" font-size="15" font-weight="700">主色</text>
+      <text x="14" y="65" fill="#FFFFFF" font-size="14">高亮蓝</text>
+      <text x="14" y="92" fill="#FFFFFF" font-size="13">#4E8DFF</text>
     </g>
-    <g transform="translate(253 0)">
-      <rect width="242" height="112" rx="12" fill="#243B6B"/>
-      <text x="18" y="38" fill="#FFFFFF" font-size="17" font-weight="700">主色</text>
-      <text x="18" y="68" fill="#FFFFFF" font-size="15">深海军蓝</text>
-      <text x="18" y="94" fill="#DCE6F8" font-size="14">#243B6B</text>
+    <g transform="translate(202 0)">
+      <rect width="190" height="112" rx="12" fill="#9EC5FF"/>
+      <text x="14" y="34" fill="#4E5563" font-size="15" font-weight="700">辅助色</text>
+      <text x="14" y="65" fill="#4E5563" font-size="14">冷浅蓝</text>
+      <text x="14" y="92" fill="#4E5563" font-size="13">#9EC5FF</text>
     </g>
-    <g transform="translate(506 0)">
-      <rect width="242" height="112" rx="12" fill="#9EC5FF"/>
-      <text x="18" y="38" fill="#243B6B" font-size="17" font-weight="700">辅助色</text>
-      <text x="18" y="68" fill="#243B6B" font-size="15">冷浅蓝</text>
-      <text x="18" y="94" fill="#243B6B" font-size="14">#9EC5FF</text>
+    <g transform="translate(404 0)">
+      <rect width="190" height="112" rx="12" fill="#F8F8F6" stroke="#D9DEE6"/>
+      <text x="14" y="34" fill="#4E5563" font-size="15" font-weight="700">背景色</text>
+      <text x="14" y="65" fill="#4E5563" font-size="14">象牙白</text>
+      <text x="14" y="92" fill="#4E5563" font-size="13">#F8F8F6</text>
     </g>
-    <g transform="translate(759 0)">
-      <rect width="241" height="112" rx="12" fill="#F39030"/>
-      <text x="18" y="38" fill="#243B6B" font-size="17" font-weight="700">强调色</text>
-      <text x="18" y="68" fill="#243B6B" font-size="15">柔亮橙</text>
-      <text x="18" y="94" fill="#243B6B" font-size="14">#F39030</text>
+    <g transform="translate(606 0)">
+      <rect width="190" height="112" rx="12" fill="#F39A36"/>
+      <text x="14" y="34" fill="#4E5563" font-size="15" font-weight="700">强调色</text>
+      <text x="14" y="65" fill="#4E5563" font-size="14">柔和橙</text>
+      <text x="14" y="92" fill="#4E5563" font-size="13">#F39A36</text>
+    </g>
+    <g transform="translate(808 0)">
+      <rect width="190" height="112" rx="12" fill="#4E5563"/>
+      <text x="14" y="34" fill="#FFFFFF" font-size="15" font-weight="700">前景色</text>
+      <text x="14" y="65" fill="#FFFFFF" font-size="14">石墨灰</text>
+      <text x="14" y="92" fill="#FFFFFF" font-size="13">#4E5563</text>
     </g>
   </g>
 </svg>
